@@ -14,7 +14,7 @@ class LoginPage (BasePage):
 
     userName = (By.XPATH,'//input[@name="user-name"]')
     password = (By.XPATH,'//input[@name="password"]')
-    click_button = (By.XPATH,'//input[@name="login-button"]')
+    sign_in_button = (By.XPATH,'//input[@name="login-button"]')
     error_msg = (By.XPATH,'//h3[@data-test="error"]')
 
 
@@ -26,7 +26,7 @@ class LoginPage (BasePage):
     def psw(self, password):
         self.type(self.password,password)
     def button_click(self):
-        self.click(self.click_button)
+        self.click_button(self.sign_in_button)
 
     def error(self):
         error_text = self.gettext(self.error_msg)
